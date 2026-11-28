@@ -1,9 +1,27 @@
 {
-  "updatedAt": "29 Nov 2026, 02:23 AM IST",
+  "updatedAt": "29 Nov 2026, 03:43 AM IST",
   "hookLine1": "Aaj ki Top 5 Khabrein jo aapke Exam ko Crack karengi - Sirf 3 minute mein!",
   "hookLine2": "Utho! Aaj ke is dynamic analysis mein RBI ka naya update aur Supreme Court ka landmark faisla shamil hai.",
   "totalArticles": 30,
   "articles": [
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "MCC society in Keralam’s Kannur wins national award",
+      "link": "https://www.thehindu.com/news/national/kerala/mcc-society-in-keralams-kannur-wins-national-award/article71754255.ece",
+      "pubDate": "Sun, 29 Nov 2026 03:29:17 +0530",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "keyPoints": "• <strong>Key Update:</strong> MCC society in Keralam’s Kannur wins national award"
+    },
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Key accused in Chhattisgarh liquor scam arrested after deportation from UAE; sent to EOW custody",
+      "link": "https://www.thehindu.com/news/national/chhattisgarh/key-accused-in-chhattisgarh-liquor-scam-arrested-after-deportation-from-uae-sent-to-eow-custody/article71754784.ece",
+      "pubDate": "Sun, 29 Nov 2026 02:22:19 +0530",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "keyPoints": "• Vikas Agrawal had fled to Dubai with his family around October 2022 after investigations into the alleged liquor scam began"
+    },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
@@ -34,29 +52,11 @@
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
-      "title": "Prisoner allegedly attacked at Kannur Central Jail",
-      "link": "https://www.thehindu.com/news/national/kerala/prisoner-allegedly-attacked-at-kannur-central-jail/article71753838.ece",
-      "pubDate": "Sun, 29 Nov 2026 02:00:22 +0530",
+      "title": "Bengal LoP post must go to Trinamool faction with majority MLA support: CM Adhikari",
+      "link": "https://www.thehindu.com/news/national/west-bengal/bengal-lop-post-must-go-to-trinamool-faction-with-majority-mla-support-cm-adhikari/article71755150.ece",
+      "pubDate": "Sun, 29 Nov 2026 02:02:22 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• <strong>Key Update:</strong> Prisoner allegedly attacked at Kannur Central Jail"
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "Over 900 old voter ID cards found abandoned in sack in Keralam’s Kozhikode",
-      "link": "https://www.thehindu.com/news/national/kerala/over-900-old-voter-id-cards-found-abandoned-in-sack-in-keralams-kozhikode/article71755545.ece",
-      "pubDate": "Sun, 29 Nov 2026 01:59:58 +0530",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• According to officials, the cards belonged to voters of Olavanna panchayat.<br>• A preliminary examination revealed that they were old voter ID cards used until 2015"
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "No Muslim community member resisted lighting of Karthigai Deepam at ‘deepathoon’: SC-appointed Receiver",
-      "link": "https://www.thehindu.com/news/cities/Madurai/sc-appointed-receiver-says-no-member-of-muslim-community-resisted-lighting-of-lamp/article71755036.ece",
-      "pubDate": "Sun, 29 Nov 2026 01:29:50 +0530",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• Both the Receivers stood over a makeshift wooden platform around the ‘deepathoon’ and witnessed its lighting in close quarters atop the hilltop"
+      "keyPoints": "• After the Calcutta High Court order, Ritabrata Banerjee ceases to be the Leader of Opposition and Akhruzzaman as the Opposition Chief Whip."
     },
     {
       "category": "economy",
@@ -115,6 +115,24 @@
     {
       "category": "ir",
       "categoryLabel": "🌐 International Relations",
+      "title": "Eisenkot, Netanyahu to hold coalition talks on Nov. 29 after rotating PM offer",
+      "link": "https://www.thehindu.com/news/international/eisenkot-netanyahu-to-hold-coalition-talks-on-nov-29-after-rotating-pm-offer/article71755762.ece",
+      "pubDate": "Sun, 29 Nov 2026 02:59:16 +0530",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "keyPoints": "• Yashar has so far agreed coalition deals with the left-leaning Democrats and the right-wing Israel Beiteinu party.<br>• Together, they have a combined total of 36 lawmakers — far short of the 61 needed for a majority in Israel's 120-seat parliament"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
+      "title": "Saudi intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
+      "link": "https://www.thehindu.com/news/international/saudi-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites/article71755751.ece",
+      "pubDate": "Sun, 29 Nov 2026 02:26:07 +0530",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "keyPoints": "• Saudi authorities also issued security alerts in Jazan and other parts of ‌the kingdom, including the Eastern Province, where the Houthis also ​claimed to have struck the Hawiyah gas plant"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
       "title": "Magnitude 5 earthquake hits California: USGS",
       "link": "https://www.thehindu.com/news/international/magnitude-5-earthquake-hits-california-usgs/article71755728.ece",
       "pubDate": "Sun, 29 Nov 2026 01:13:16 +0530",
@@ -147,24 +165,6 @@
       "pubDate": "Sat, 28 Nov 2026 22:43:05 +0530",
       "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
       "keyPoints": "• Piracy has seen a resurgence in the waters off the Horn of Africa, with at least 16 attacks since April, the highest level since 2013"
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Taipei mayor re-elected in tight race",
-      "link": "https://www.thehindu.com/news/international/taipei-mayor-re-elected-in-tight-race/article71755528.ece",
-      "pubDate": "Sat, 28 Nov 2026 22:39:06 +0530",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "keyPoints": "• Chiang Wan-an, 47, is a rising star in the Kuomintang party (KMT), which favours closer relations with China, and is seen as a potential future presidential candidate"
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Bangladesh deploys border guards across seven districts amid political unrest, says report",
-      "link": "https://www.thehindu.com/news/international/bangladesh-deploys-border-guards-across-seven-districts-amid-political-unrest-says-report/article71755287.ece",
-      "pubDate": "Sat, 28 Nov 2026 21:48:51 +0530",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "keyPoints": "• As many as 56 platoons have been deployed in Gopalganj, Hasina's home district, according to a report on the state-run BSS news agency"
     },
     {
       "category": "scitech",

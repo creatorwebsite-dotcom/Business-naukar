@@ -1,9 +1,36 @@
 {
-  "updatedAt": "30 Nov 2026, 01:56 AM IST",
+  "updatedAt": "30 Nov 2026, 02:46 AM IST",
   "hookLine1": "Aaj ki Top 5 Khabrein jo aapke Exam ko Crack karengi - Sirf 3 minute mein!",
   "hookLine2": "Utho! Aaj ke is dynamic analysis mein RBI ka naya update aur Supreme Court ka landmark faisla shamil hai.",
   "totalArticles": 30,
   "articles": [
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills",
+      "link": "https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece",
+      "pubDate": "Mon, 30 Nov 2026 02:04:06 +0530",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "keyPoints": "• Sharad Pawar makes no commitment; Rahul Gandhi, in a cryptic comment after the meeting, says “It’s all good”"
+    },
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Find courage to withstand pressure: Rohit Pawar urges Supriya Sule to oppose delimitation Bill",
+      "link": "https://www.thehindu.com/news/national/maharashtra/do-not-support-delimitation-bill-rohit-tells-sule-says-bjp-sympathisers-in-ncp-sp-pushing-move/article71758071.ece",
+      "pubDate": "Mon, 30 Nov 2026 02:02:31 +0530",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "keyPoints": "• In the letter addressed to Supriya Sule, the Karjat-Jamkhed MLA said there is widespread resentment among party workers against the Bill"
+    },
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "NPF seeks two more Lok Sabha berths, one additional RS seat for Nagaland under delimitation",
+      "link": "https://www.thehindu.com/news/national/nagaland/npf-seeks-two-more-lok-sabha-berths-one-additional-rs-seat-for-nagaland-under-delimitation/article71758535.ece",
+      "pubDate": "Mon, 30 Nov 2026 01:34:46 +0530",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "keyPoints": "• Nagaland currently has one seat each in the two houses of Parliament"
+    },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
@@ -30,33 +57,6 @@
       "pubDate": "Mon, 30 Nov 2026 01:00:54 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
       "keyPoints": "• Sharad Pawar gave no commitment after Opposition leaders met him; Supriya Sule, Mr.<br>• Pawar’s daughter, was not present and updated her WhatsApp status to ‘Delhi’ after the meet"
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills",
-      "link": "https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece",
-      "pubDate": "Mon, 30 Nov 2026 00:54:36 +0530",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• Sharad Pawar makes no commitment; Rahul Gandhi, in a cryptic comment after the meeting, says “It’s all good”"
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "430 kg of gutkha seized, one held in Villupuram",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/430-kg-of-gutkha-seized-one-held-in-villupuram/article71757374.ece",
-      "pubDate": "Mon, 30 Nov 2026 00:43:33 +0530",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• The team arrested the driver of the vehicle containing the contraband"
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "INDIA bid in vain; Stalin says DMK has no option but to support Delimitation Bill",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/india-blocs-outreach-fails-stalin-says-dmk-has-no-option-but-to-support-delimitation-bill/article71757894.ece",
-      "pubDate": "Mon, 30 Nov 2026 00:38:25 +0530",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• The support of the DMK’s 22 Lok Sabha MPs and eight Rajya Sabha members, is crucial for the passage of the Bill"
     },
     {
       "category": "economy",
@@ -115,6 +115,24 @@
     {
       "category": "ir",
       "categoryLabel": "🌐 International Relations",
+      "title": "Israel approves ‘pilot’ deployment of international stabilisation force in Gaza",
+      "link": "https://www.thehindu.com/news/international/israel-approves-pilot-deployment-of-international-stabilisation-force-in-gaza/article71758721.ece",
+      "pubDate": "Mon, 30 Nov 2026 02:40:13 +0530",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "keyPoints": "• Israel, ‌it said, ​would continue to work with ⁠the U.S.<br>• and President Donald ‌Trump’s Board of Peace on all matters related to Gaza"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
+      "title": "Spain vote in an election dominated by housing issues and potential far-right gains",
+      "link": "https://www.thehindu.com/news/international/spain-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/article71757302.ece",
+      "pubDate": "Mon, 30 Nov 2026 00:09:46 +0530",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "keyPoints": "• Turnout reached 68.1% ‌by 6 p.m.<br>• (1700 GMT), up from ‌53.1% recorded at the same time during ‌the previous ‌national ⁠ballot in July ⁠2023"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
       "title": "Bangladeshis would have suffered ‘kicks from Pakistani military boots’ without independence: Hasina",
       "link": "https://www.thehindu.com/news/international/bangladeshis-would-have-suffered-kicks-from-pakistani-military-boots-without-independence-hasina/article71758464.ece",
       "pubDate": "Sun, 29 Nov 2026 22:40:29 +0530",
@@ -147,24 +165,6 @@
       "pubDate": "Sun, 29 Nov 2026 21:29:04 +0530",
       "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
       "keyPoints": "• In Zaporizhzhia, rescuers pulled a 14-year-old girl alive from the rubble after guided aerial bombs struck the city centre, regional Gov."
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Spain vote in an election dominated by housing issues and potential far-right gains",
-      "link": "https://www.thehindu.com/news/international/spain-vote-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains/article71757302.ece",
-      "pubDate": "Sun, 29 Nov 2026 15:43:23 +0530",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "keyPoints": "• The election is widely seen as a referendum on incumbent Prime Minister Pedro Sanchez"
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Pakistan troops sent to Saudi Arabia to bolster defence ties",
-      "link": "https://www.thehindu.com/news/international/pakistan-troops-sent-to-saudi-arabia-to-bolster-defence-ties/article71757182.ece",
-      "pubDate": "Sun, 29 Nov 2026 14:20:25 +0530",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "keyPoints": "• A send-off ceremony took place on November 29, a day after the Makkah Defence Alliance's top decision-making body met in Islamabad, according to a statement issued by the Inter-Services Public Relations (ISPR), the media wing of the military"
     },
     {
       "category": "scitech",

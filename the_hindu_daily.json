@@ -1,5 +1,5 @@
 {
-  "updatedAt": "01 Dec 2026, 09:19 AM IST",
+  "updatedAt": "01 Dec 2026, 11:33 AM IST",
   "hookLine1": "Aaj ki Top 5 Khabrein jo aapke Exam ko Crack karengi - Sirf 3 minute mein!",
   "hookLine2": "Utho! Aaj ke is dynamic analysis mein RBI ka naya update aur Supreme Court ka landmark faisla shamil hai.",
   "totalArticles": 30,
@@ -7,56 +7,74 @@
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
-      "title": "Special Parliament session on delimitation: Opposition reaches out to individual MPs, Lok Sabha set to vote on Bills today",
+      "title": "Congress MP Prashant Padole, two others injured in car crash in Nagpur",
+      "link": "https://www.thehindu.com/news/national/maharashtra/congress-mp-prashant-padole-two-others-injured-in-car-crash-in-nagpur/article71763997.ece",
+      "pubDate": "Tue, 01 Dec 2026 11:19:18 +0530",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "keyPoints": "• Fresh twist to the accident, local Congress leaders said that Padole was not heading to Nagpur airport to board a flight to Delhi to vote on the delimitation bill in Parliament and had been unreachable since November 30"
+    },
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Special Parliament session on delimitation: Lok Sabha adjourns for an hour in mark of respect over death of sitting member Abhijit Gangopadhyay",
       "link": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
-      "pubDate": "Tue, 01 Dec 2026 09:03:37 +0530",
+      "pubDate": "Tue, 01 Dec 2026 11:17:28 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• Lok Sabha is expected to vote on the 132nd Constitution Amendment Bill at 4 p.m.<br>• on Tuesday (December 1, 2026), after 14 hours were allotted for a discussion on the Bills"
+      "keyPoints": "• Lok Sabha is slated to vote on the 132nd Constitution Amendment Bill at 4 p.m.<br>• today, after 14 hours were allotted for a discussion on the Bills"
     },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
-      "title": "PM Modi invokes Mahabharata verse on women’s dignity amid Lok Sabha debate on women’s reservation Bill",
-      "link": "https://www.thehindu.com/news/national/pm-modi-invokes-mahabharata-verse-on-womens-dignity-amid-lok-sabha-debate-on-womens-reservation-bill/article71763703.ece",
-      "pubDate": "Tue, 01 Dec 2026 09:03:13 +0530",
+      "title": "Karnataka High Court directs SBI to pay ₹53 lakh compensation for losing borrower’s original property documents",
+      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-high-court-directs-sbi-to-pay-53-lakh-compensation-for-losing-borrowers-original-property-documents/article71761075.ece",
+      "pubDate": "Tue, 01 Dec 2026 11:12:40 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• Voting for the passage of the bills is expected to take place in the House on December 1, 2026"
+      "keyPoints": "• The borrower was its own former manager, whose original property documents mortgaged with the bank were lost while in the custody of the bank"
     },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
-      "title": "Cancellation disrupts recruitment process, says U.P. CM Adityanath",
-      "link": "https://www.thehindu.com/news/national/uttar-pradesh/cancellation-disrupts-recruitment-process-says-up-cm-adityanath/article71763630.ece",
-      "pubDate": "Tue, 01 Dec 2026 09:00:08 +0530",
+      "title": "Parliament proceeding: Speaker breaks away from convention",
+      "link": "https://www.thehindu.com/news/national/parliament-proceeding-speaker-breaks-away-from-convention/article61592897.ece",
+      "pubDate": "Tue, 01 Dec 2026 11:12:29 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• The Samajwadi Party president Akhilesh Yadav hit out at the Bharatiya Janata Party over the cancellation alleging jobs are not on the BJP’s agenda"
+      "keyPoints": "• House adjourned only till 2 p.m.<br>• at death of LJP member Ram Chandra Paswan"
     },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
-      "title": "Abhijit Gangopadhyay, West Bengal BJP MP, passes away",
-      "link": "https://www.thehindu.com/news/national/abhijit-gangopadhyay-west-bengal-bjp-mp-passes-away/article71763635.ece",
-      "pubDate": "Tue, 01 Dec 2026 08:50:45 +0530",
+      "title": "Horse-trading ahead of delimitation bill vote, MPs offered up to ₹130 crore: Rohit Pawar",
+      "link": "https://www.thehindu.com/news/national/maharashtra/horse-trading-ahead-of-delimitation-bill-vote-mps-offered-up-to-130-crore-rohit-pawar/article71763920.ece",
+      "pubDate": "Tue, 01 Dec 2026 11:04:29 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• Gangopadhyay attended the Parliament session on November 30, 2026"
+      "keyPoints": "• In a post on X, the Karjat-Jamkhed MLA said he reached Delhi late on November 30 at the insistence of party office-bearers to convey the sentiments of party workers and people of Maharashtra to the MPs"
     },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
-      "title": "Shiv Sena accuses Congress of ‘gerrymandering’",
-      "link": "https://www.thehindu.com/news/cities/mumbai/shiv-sena-accuses-congress-of-gerrymandering/article71763679.ece",
-      "pubDate": "Tue, 01 Dec 2026 08:50:35 +0530",
+      "title": "Madhya Pradesh Cabinet clears ₹2,150 crore for development and welfare schemes",
+      "link": "https://www.thehindu.com/news/national/madhya-pradesh/madhya-pradesh-cabinet-clears-2150-crore-for-development-and-welfare-schemes/article71763902.ece",
+      "pubDate": "Tue, 01 Dec 2026 11:03:03 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• Shiv Sena MP Dhairyasheel Mane accused the Congress of ‘gerrymandering’ to divide the Thane Lok Sabha constituency in Maharashtra in the year 2009"
+      "keyPoints": "• ₹500 crore earmarked for Geeta Bhavans; DA hiked to 60%, 5,328 higher education posts approved"
     },
     {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "What lies beneath the tumult within NCP(SP) over support to delimitation Bill? | Explained",
-      "link": "https://www.thehindu.com/news/national/maharashtra/what-lies-beneath-the-tumult-within-ncpsp-over-support-to-delimitation-bill-explained/article71763666.ece",
-      "pubDate": "Tue, 01 Dec 2026 08:49:31 +0530",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• Though this is not the first time Sharad Pawar’s party has supported the BJP, the move this time has led to a barrage of criticism and rebellions in the party ranks"
+      "category": "economy",
+      "categoryLabel": "📈 Economy & Banking",
+      "title": "Gross GST mop-up rises 27% to over ₹2.16 lakh crore in November",
+      "link": "https://www.thehindu.com/business/Economy/gross-gst-mop-up-rises-27-to-over-216-lakh-crore-in-november/article71764021.ece",
+      "pubDate": "Tue, 01 Dec 2026 11:23:46 +0530",
+      "examRelevance": "GS Paper-III & Banking/SSC: RBI Monetary Policy, GDP, Inflation, Budget & Banking",
+      "keyPoints": "• During April-November of FY27, gross GST mop-up grew 15% to over ₹16.94 lakh crore"
+    },
+    {
+      "category": "economy",
+      "categoryLabel": "📈 Economy & Banking",
+      "title": "Commercial LPG prices hiked ₹20 per cylinder, ATF slashed ₹23.58 per litre",
+      "link": "https://www.thehindu.com/business/Economy/commercial-lpg-prices-hiked-aviation-fuel-rates-cut-from-december-1/article71763743.ece",
+      "pubDate": "Tue, 01 Dec 2026 10:56:35 +0530",
+      "examRelevance": "GS Paper-III & Banking/SSC: RBI Monetary Policy, GDP, Inflation, Budget & Banking",
+      "keyPoints": "• The price of a 5-kg Free Trade LPG cylinder has been increased by ₹5, taking the revised price in Delhi to ₹787 per cylinder from December 1"
     },
     {
       "category": "economy",
@@ -95,22 +113,13 @@
       "keyPoints": "• The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal.<br>• While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away"
     },
     {
-      "category": "economy",
-      "categoryLabel": "📈 Economy & Banking",
-      "title": "Fine print: Case of the ‘material fact’",
-      "link": "https://www.thehindu.com/business/Economy/fine-print-case-of-the-material-fact/article71756782.ece",
-      "pubDate": "Sun, 29 Nov 2026 07:36:11 +0530",
-      "examRelevance": "GS Paper-III & Banking/SSC: RBI Monetary Policy, GDP, Inflation, Budget & Banking",
-      "keyPoints": "• During an initiative to understand whether the common man understood the written word in an insurance policy, I had this hilarious conversation about an important and common insurance term"
-    },
-    {
-      "category": "economy",
-      "categoryLabel": "📈 Economy & Banking",
-      "title": "Who foots the bill for money lost to phishers",
-      "link": "https://www.thehindu.com/business/Economy/who-foots-the-bill-for-money-lost-to-phishers/article71756772.ece",
-      "pubDate": "Sun, 29 Nov 2026 07:30:41 +0530",
-      "examRelevance": "GS Paper-III & Banking/SSC: RBI Monetary Policy, GDP, Inflation, Budget & Banking",
-      "keyPoints": "• The bank must resolve the complaint and determine liability within 90 days.<br>• The burden of establishing customer liability, however, rests with the bank"
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
+      "title": "Trump’s threats have united Canada like never before, former Prime Ministers say",
+      "link": "https://www.thehindu.com/news/international/trumps-threats-have-united-canada-like-never-before-former-prime-ministers-say/article71763783.ece",
+      "pubDate": "Tue, 01 Dec 2026 11:16:05 +0530",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "keyPoints": "• ‘This 51st state stuff is not a plan.<br>• He actually means it on a certain level,’ Stephen Harper said"
     },
     {
       "category": "ir",
@@ -156,15 +165,6 @@
       "pubDate": "Tue, 01 Dec 2026 07:20:07 +0530",
       "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
       "keyPoints": "• The intense storms are building against the backdrop of an exceptionally strong El Nino climate pattern, along with a marine heatwave and human-caused climate change"
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Nvidia’s Huang faces U.S. Congress grilling over spy scandal",
-      "link": "https://www.thehindu.com/news/international/nvidias-huang-faces-us-congress-grilling-over-spy-scandal/article71763575.ece",
-      "pubDate": "Tue, 01 Dec 2026 07:07:18 +0530",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "keyPoints": "• The House Intelligence Committee will no longer be part of the group of lawmakers questioning Mr.<br>• Huang at the closed-door session, drawing criticism from Democrats that Republicans were trying to spare the tech tycoon, a close ally of U.S.<br>• President Donald Trump"
     },
     {
       "category": "scitech",

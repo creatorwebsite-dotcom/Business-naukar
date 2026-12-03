@@ -1,5 +1,5 @@
 {
-  "updatedAt": "03 Dec 2026, 11:04 AM IST",
+  "updatedAt": "03 Dec 2026, 03:51 PM IST",
   "hookLine1": "Aaj ki Top 5 Khabrein jo aapke Exam ko Crack karengi - Sirf 3 minute mein!",
   "hookLine2": "Utho! Aaj ke is dynamic analysis mein RBI ka naya update aur Supreme Court ka landmark faisla shamil hai.",
   "totalArticles": 30,
@@ -7,56 +7,65 @@
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
-      "title": "Prashant Kishor accuses Tejashwi of making a deal with Amit Shah and BJP",
-      "link": "https://www.thehindu.com/news/national/bihar/prashant-kishor-accuses-tejashwi-of-making-a-deal-with-amit-shah-and-bjp/article71771940.ece",
-      "pubDate": "Thu, 03 Dec 2026 11:00:24 +0530",
+      "title": "Rare sighting of saltwater crocodile off Marakkanam coast after decades",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/rare-sighting-of-saltwater-crocodile-off-marakkanam-coast-after-decades/article71772396.ece",
+      "pubDate": "Thu, 03 Dec 2026 15:49:17 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• Kishor warned RJD alliance partner Congress and other anti-BJP parties in Bihar to think over alliance with RJD; the JSP leader mentioned that even Muslims have to rethink as they have been stabbed in the back"
+      "keyPoints": "• The crocodile was spotted by fishermen who had ventured out to sea; mistaking it for a freshwater species, they attempted to catch and rescue it, but the animal repeatedly dived into deep waters and escaped"
     },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
-      "title": "Special Parliament session on delimitation LIVE: Rajya Sabha set to continue debate, vote on Bills",
+      "title": "With Rajya Sabha nod, Parliament passes Constitution Amendment Bill to implement women’s quota",
+      "link": "https://www.thehindu.com/news/national/delimitation-bill-women-quota-rajya-sabha-voting-parliament-special-session/article71772502.ece",
+      "pubDate": "Thu, 03 Dec 2026 15:48:31 +0530",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "keyPoints": "• As many as 177 members of the upper house voted in favour of the motion, with 65 MPs opposing it.<br>• There were no abstentions"
+    },
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Special Parliament session, LIVE: Rajya Sabha passes Constitution (132nd Amendment) Bill, 2026 by required majority",
       "link": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
-      "pubDate": "Thu, 03 Dec 2026 10:58:55 +0530",
+      "pubDate": "Thu, 03 Dec 2026 15:48:30 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• Parties like the DMK, the NCP (SP), the AIADMK, the BRS, the BJD, and the YSRCP have promised to support the legislation in the Rajya Sabha"
+      "keyPoints": "• 177 MPs in Rajya Sabha voted in favour of motion to consider Constitution Amendment Bill; 65 voted against it"
     },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
-      "title": "Data entry clerks, administrative assistants to see maximum job losses: Survey",
-      "link": "https://www.thehindu.com/business/data-entry-clerks-administrative-assistants-to-see-maximum-job-losses-survey/article71771796.ece",
-      "pubDate": "Thu, 03 Dec 2026 10:57:28 +0530",
+      "title": "Revanth directs officials to expedite tenders for Personal Rapid Transit System in Hyderabad",
+      "link": "https://www.thehindu.com/news/cities/Hyderabad/revanth-directs-officials-to-expedite-tenders-for-personal-rapid-transit-system-in-hyderabad/article71772352.ece",
+      "pubDate": "Thu, 03 Dec 2026 15:46:36 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• The survey found that the roles likely to see the largest gains in India are AI and machine learning specialists, as well as sales, account and relationship managers"
+      "keyPoints": "• Revanth directs officials to expedite tenders for Personal Rapid Transit System in Hyderabad"
     },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
-      "title": "Former GP president shot dead at wedding hall in Karnataka’s Aurad; father accuses BJP MLA Prabhu Chauhan’s son",
-      "link": "https://www.thehindu.com/news/national/karnataka/former-gp-president-shot-dead-in-wedding-hall-in-aurad-father-accuses-mlas-son-south-lead/article71770593.ece",
-      "pubDate": "Thu, 03 Dec 2026 10:55:42 +0530",
+      "title": "Foundation stone laid for Telangana’s first Automated Driving Testing Station; in-person test mandatory for all",
+      "link": "https://www.thehindu.com/news/national/telangana/foundation-stone-laid-for-telanganas-first-automated-driving-testing-station-in-person-test-mandatory-for-all/article71771916.ece",
+      "pubDate": "Thu, 03 Dec 2026 15:44:06 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• Victim’s father alleged that Deepak had been fighting against corruption by the MLA for the past several years"
+      "keyPoints": "• The facility in Nagole is the first of seven Automated Driving Testing Stations planned in and around Hyderabad"
     },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
-      "title": "AAP suspends Anandpur Sahib MP Malvinder Singh Kang from party",
-      "link": "https://www.thehindu.com/news/national/aap-suspends-anandpur-sahib-mp-malvinder-singh-kang-from-party/article71771907.ece",
-      "pubDate": "Thu, 03 Dec 2026 10:45:05 +0530",
+      "title": "Tamil Nadu govt. extends financial assistance scheme to kin of TV news journalists who die in service",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-government-extends-financial-assistance-scheme-to-kin-of-tv-news-journalists-who-die-in-service/article71772452.ece",
+      "pubDate": "Thu, 03 Dec 2026 15:42:50 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• On December 2, the party said it would approach the Lok Sabha Speaker with a formal petition seeking Mr.<br>• Kang’s disqualification under the anti-defection law for violating party’s parliamentary directions"
+      "keyPoints": "• The scheme was previously available to the families of print media journalists who die in service"
     },
     {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "More women level fresh allegations against Keralam YouTuber ‘Shaji Pappan’",
-      "link": "https://www.thehindu.com/news/national/kerala/more-women-level-fresh-allegations-against-keralam-youtuber-shaji-pappan/article71771884.ece",
-      "pubDate": "Thu, 03 Dec 2026 10:40:18 +0530",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• Voice messages posted by some of these women accuse him of sending them vulgar messages and inviting them to his house when his wife was away"
+      "category": "economy",
+      "categoryLabel": "📈 Economy & Banking",
+      "title": "India, U.S. hold ‘positive, forward-looking’ discussions on trade pact",
+      "link": "https://www.thehindu.com/news/national/india-us-hold-positive-forward-looking-discussions-on-trade-pact/article71772264.ece",
+      "pubDate": "Thu, 03 Dec 2026 13:22:37 +0530",
+      "examRelevance": "GS Paper-III & Banking/SSC: RBI Monetary Policy, GDP, Inflation, Budget & Banking",
+      "keyPoints": "• A delegation from the Office of the United States Trade Representative (USTR), headed by Brendan Lynch, was in India from November 30 to December 2, to take forward the discussions on the India-U.S.<br>• Bilateral Trade Agreement"
     },
     {
       "category": "economy",
@@ -104,13 +113,49 @@
       "keyPoints": "• India’s power consumption increased 11% in November to 136.54 billion units."
     },
     {
-      "category": "economy",
-      "categoryLabel": "📈 Economy & Banking",
-      "title": "United Forum calls for strike on 3 December against IDBI Bank privatisation",
-      "link": "https://www.thehindu.com/business/united-forum-calls-for-strikeon-3-decemberagainst-idbi-bank-privatisation/article71764376.ece",
-      "pubDate": "Tue, 01 Dec 2026 16:32:35 +0530",
-      "examRelevance": "GS Paper-III & Banking/SSC: RBI Monetary Policy, GDP, Inflation, Budget & Banking",
-      "keyPoints": "• Forum seeks to halt to the sale of the bank and an inquiry by a Joint Parliamentary Committee"
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
+      "title": "Israeli MPs enter talks with Eisenkot after Naftali Bennett tried to veto coalition",
+      "link": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece",
+      "pubDate": "Thu, 03 Dec 2026 14:14:10 +0530",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "keyPoints": "• Gadi Eisenkot has promised to present a new government before a December 6, 2026 deadline, with caretaker Prime Minister Benjamin Netanyahu looking for opportunities to stay in power"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
+      "title": "Asia has awakened, future is bullish, says Indonesian President Prabowo",
+      "link": "https://www.thehindu.com/news/international/indonesian-president-prabowo-subianto-on-asia-development/article71772288.ece",
+      "pubDate": "Thu, 03 Dec 2026 13:43:33 +0530",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "keyPoints": "• The two-day New Asia Forum, organised by Danantara, Indonesia’s sovereign wealth fund, seeks to strengthen international cooperation and encourage investment across Asia"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
+      "title": "Strongest El Nino ever recorded set to peak December-January: UN",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
+      "pubDate": "Thu, 03 Dec 2026 12:59:10 +0530",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "keyPoints": "• The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
+      "title": "Norway ruling party to axe Nobel Peace Prize committee chief",
+      "link": "https://www.thehindu.com/news/international/norway-ruling-party-to-axe-nobel-peace-prize-committee-chief/article71772052.ece",
+      "pubDate": "Thu, 03 Dec 2026 11:56:54 +0530",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "keyPoints": "• The Norwegian Nobel Prize Committee has faced politically charged criticism in recent times, notably from U.S.<br>• President Donald Trump, who openly lobbied to get the prize and attacked the committee's credibility after failing to win it"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
+      "title": "Nvidia CEO Jensen Huang faces public grilling at U.S. Senate",
+      "link": "https://www.thehindu.com/news/international/nvidia-ceo-jensen-huang-faces-public-grilling-at-us-senate/article71772059.ece",
+      "pubDate": "Thu, 03 Dec 2026 11:43:42 +0530",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "keyPoints": "• The Senate Banking Committee is due to open its hearing at 10:00 a.m."
     },
     {
       "category": "ir",
@@ -122,103 +167,58 @@
       "keyPoints": "• Rashed Khan, a senior aide to Prime Minister Tarique Rahman, said on Wednesday, December 2, that Hasina will be arrested if she returns to Bangladesh, regardless of how she enters the country"
     },
     {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Nepal death toll jumps to 5,366 in August flood: disaster authority",
-      "link": "https://www.thehindu.com/news/international/nepal-death-toll-jumps-to-5366-in-august-flood-disaster-authority/article71771846.ece",
-      "pubDate": "Thu, 03 Dec 2026 10:03:24 +0530",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "keyPoints": "• The flood was triggered when a high-altitude glacier on the Nepal-China border collapsed, unleashing a torrent of water, ice, rock and debris"
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
-      "link": "https://www.thehindu.com/news/international/eisenkots-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand/article71771698.ece",
-      "pubDate": "Thu, 03 Dec 2026 06:07:39 +0530",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "keyPoints": "• A day after striking a coalition deal, Naftali Bennett, a right-wing ‌ex-prime minister, announced he would not agree to be part of a minority government that relies ‌on ⁠the Joint List to take and keep power; the Together party has 12 seats, representing one-quarter of Gadi Eisenkot’s coalition"
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Paraguay charges former first lady with laundering $350,000 in cash used to furnish summer home",
-      "link": "https://www.thehindu.com/news/international/paraguay-charges-former-first-lady-with-laundering-350000-in-cash-used-to-furnish-summer-home/article71770979.ece",
-      "pubDate": "Thu, 03 Dec 2026 05:56:38 +0530",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "keyPoints": "• The couple ran “a coordinated scheme” to pay in cash outside the banking system and hide the payments in their financial records, prosecutors allege in the arrest order"
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Rubio warns against widening Ukraine war as Poland seeks missile shootdowns at NATO",
-      "link": "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece",
-      "pubDate": "Thu, 03 Dec 2026 04:33:34 +0530",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "keyPoints": "• The lack of consensus means the organisation will take no collective action, although NATO commanders are weighing what more might be sent to help Poland beyond a surveillance plane already deployed in the wake of the missile incident.<br>• Mostly, it will be up to individual nations to respond to such challenges"
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "U.S. appeals court allows execution of Fort Hood shooter to proceed",
-      "link": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
-      "pubDate": "Thu, 03 Dec 2026 04:28:45 +0530",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "keyPoints": "• The decision from the 10th U.S.<br>• Circuit Court of Appeals is likely to be appealed to the U.S."
+      "category": "scitech",
+      "categoryLabel": "🚀 Science, Tech & Environment",
+      "title": "Chip Age Review: The hidden cost of the chip that runs our world",
+      "link": "https://www.thehindu.com/sci-tech/technology/chip-age-review-the-hidden-cost-of-the-chip-that-runs-our-world/article71771764.ece",
+      "pubDate": "Thu, 03 Dec 2026 15:46:07 +0530",
+      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
+      "keyPoints": "• Rakesh Kumar’s Chip Age tells the story of a piece of hardware that became central to the functioning of our modern world"
     },
     {
       "category": "scitech",
       "categoryLabel": "🚀 Science, Tech & Environment",
-      "title": "Anthropic, others support U.S. post-quantum encryption guidance",
+      "title": "National Health Accounts 2023–24 & the case for planning health financing with private hospitals",
+      "link": "https://www.thehindu.com/sci-tech/health/national-health-accounts-202324-the-case-for-planning-health-financing-with-private-hospitals/article71738291.ece",
+      "pubDate": "Thu, 03 Dec 2026 15:45:44 +0530",
+      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
+      "keyPoints": "• Private hospitals already deliver much of India’s inpatient and complex care, yet patients are least financially protected when they enter one.<br>• Experience abroad suggests that ownership need not determine access when financing is pooled and purchasing is strong"
+    },
+    {
+      "category": "scitech",
+      "categoryLabel": "🚀 Science, Tech & Environment",
+      "title": "U.S. tech giants release rare joint statement, support call for transition to higher digital security standards",
       "link": "https://www.thehindu.com/sci-tech/technology/anthropic-others-support-us-post-quantum-encryption-guidance/article71771892.ece",
-      "pubDate": "Thu, 03 Dec 2026 10:42:17 +0530",
+      "pubDate": "Thu, 03 Dec 2026 14:58:57 +0530",
       "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
-      "keyPoints": "• Anthropic and other ​tech firms ‌on Wednesday backed U.S.<br>• ​government guidance ⁠urging organisations to adopt new encryption ‌standards"
+      "keyPoints": "• NSA issued an advisory urging owners, operators and vendors of national security systems to immediately accelerate their transition to “quantum-resistant cryptography”"
     },
     {
       "category": "scitech",
       "categoryLabel": "🚀 Science, Tech & Environment",
-      "title": "Maharashtra FDA suspends licences of nine food establishments, eight arrested in Statewide drive",
-      "link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-fda-suspends-licences-of-nine-food-establishments-eight-arrested-in-statewide-drive/article71768278.ece",
-      "pubDate": "Thu, 03 Dec 2026 10:29:26 +0530",
+      "title": "The overstated buzz for Bandipur’s melanistic leopard cubs",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/the-overstated-buzz-for-bandipurs-melanistic-leopard-cubs/article71771948.ece",
+      "pubDate": "Thu, 03 Dec 2026 14:04:10 +0530",
       "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
-      "keyPoints": "• Two Mumbai establishments face action over food safety violations; prohibited food products worth ₹12.15 lakh seized across the State"
+      "keyPoints": "• Melanistic leopards, a.k.a.<br>• black panthers, make headlines whenever they are sighted in India, but they are less rare than believed"
     },
     {
       "category": "scitech",
       "categoryLabel": "🚀 Science, Tech & Environment",
-      "title": "No ‘severe’ AQI day in November: Environment Minister thanks people of Delhi for cooperation",
-      "link": "https://www.thehindu.com/news/cities/Delhi/no-severe-aqi-day-in-november-environment-minister-thanks-people-of-delhi-for-cooperation/article71769381.ece",
-      "pubDate": "Thu, 03 Dec 2026 10:28:16 +0530",
+      "title": "Strongest El Nino ever recorded set to peak December-January: UN",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
+      "pubDate": "Thu, 03 Dec 2026 12:59:10 +0530",
       "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
-      "keyPoints": "• Manjinder Sirsa said that since October 1, over 4.06 lakh vehicle pollution challans have been issued and 3,246 old vehicles impounded"
+      "keyPoints": "• The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens"
     },
     {
       "category": "scitech",
       "categoryLabel": "🚀 Science, Tech & Environment",
-      "title": "Despite increased funding, Keralam fails to stem infant deaths in Attappady",
-      "link": "https://www.thehindu.com/news/national/kerala/despite-pumping-in-funds-keralam-fails-to-stem-infant-deaths-in-attappady/article71769838.ece",
-      "pubDate": "Thu, 03 Dec 2026 10:23:57 +0530",
+      "title": "Make the maker pay: why India needs a medicine take-back law",
+      "link": "https://www.thehindu.com/sci-tech/health/make-the-maker-pay-why-india-needs-a-medicine-take-back-law/article71723285.ece",
+      "pubDate": "Thu, 03 Dec 2026 12:25:18 +0530",
       "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
-      "keyPoints": "• Eight of 167 tribal babies born in the region during the first seven months of the 2026-27 financial year died before turning one, putting the infant mortality rate at nearly 48 per 1,000 live births"
-    },
-    {
-      "category": "scitech",
-      "categoryLabel": "🚀 Science, Tech & Environment",
-      "title": "India becomes ‘high’ human development nation for first time, after two decades in medium category: UNDP",
-      "link": "https://www.thehindu.com/news/national/india-becomes-high-human-development-nation-for-first-time-after-two-decades-in-medium-category-undp/article71769100.ece",
-      "pubDate": "Thu, 03 Dec 2026 10:23:41 +0530",
-      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
-      "keyPoints": "• India ranks 127 out of 193 countries, with an 11% rise in its Human Development Index between 2015 and 2025, beating global averages; life expectancy, years in school, and income all improved, but 30% of HDI lost due to inequalities, says UNDP report"
-    },
-    {
-      "category": "scitech",
-      "categoryLabel": "🚀 Science, Tech & Environment",
-      "title": "EU ban on sexualised AI deepfakes kicks in",
-      "link": "https://www.thehindu.com/sci-tech/technology/eu-ban-on-sexualised-ai-deepfakes-kicks-in/article71771770.ece",
-      "pubDate": "Thu, 03 Dec 2026 10:19:58 +0530",
-      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
-      "keyPoints": "• The EU ban applies to what Brussels calls \"nudifier\" systems that use artificial intelligence to create or manipulate images that are sexually explicit"
+      "keyPoints": "• Unused medicines have nowhere to go, while pharmaceutical manufacturing pollution remains inadequately regulated.<br>• India needs a producer-funded take-back system backed by stringent controls on industrial discharges"
     },
     {
       "category": "editorial",

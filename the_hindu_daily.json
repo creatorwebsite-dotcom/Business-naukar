@@ -1,9 +1,18 @@
 {
-  "updatedAt": "04 Dec 2026, 07:28 AM IST",
+  "updatedAt": "04 Dec 2026, 08:36 AM IST",
   "hookLine1": "Aaj ki Top 5 Khabrein jo aapke Exam ko Crack karengi - Sirf 3 minute mein!",
   "hookLine2": "Utho! Aaj ke is dynamic analysis mein RBI ka naya update aur Supreme Court ka landmark faisla shamil hai.",
   "totalArticles": 30,
   "articles": [
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "When human eggs become big business",
+      "link": "https://www.thehindu.com/news/national/telangana/when-human-eggs-become-big-business/article71774626.ece",
+      "pubDate": "Fri, 04 Dec 2026 07:27:34 +0530",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "keyPoints": "• The desire to have a child has fuelled a lucrative market in human eggs, with a raid in Hyderabad exposing an alleged oocyte racket that drew women from different States with promises of work or money.<br>• Naveen Kumar traces the network of fertility clinics, recruiters and intermediaries, examining how vulnerable women were exploited and medical safeguards allegedly flouted for profit"
+    },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
@@ -48,15 +57,6 @@
       "pubDate": "Fri, 04 Dec 2026 06:58:09 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
       "keyPoints": "• The Delimitation Bill cleared the Rajya Sabha with 177 votes in favour and 65 against, paving the way for 33% women’s reservation in Parliament.<br>• Follow key developments of the day here."
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "Adoption, merger or privatisation?: Karnataka’s plans for government schools spark questions",
-      "link": "https://www.thehindu.com/news/national/karnataka/adoption-merger-or-privatisation-karnatakas-plans-for-government-schools-sparks-questions/article71768753.ece",
-      "pubDate": "Fri, 04 Dec 2026 06:58:00 +0530",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• The Karnataka government’s twin initiatives — encouraging private participation in government schools and consolidating existing schools under the KPS model — have triggered a wide debate.<br>• speaks to the stakeholders on what they entail"
     },
     {
       "category": "economy",
@@ -115,6 +115,42 @@
     {
       "category": "ir",
       "categoryLabel": "🌐 International Relations",
+      "title": "Edmundo Gonzalez, widely recognised as Venezuela’s presidential election winner, returns from exile",
+      "link": "https://www.thehindu.com/news/international/edmundo-gonzalez-widely-recognised-as-venezuelas-presidential-election-winner-returns-from-exile/article71775709.ece",
+      "pubDate": "Fri, 04 Dec 2026 08:28:02 +0530",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "keyPoints": "• Gonzalez arrived at an airport outside Venezuela's capital, Caracas, on a flight from Spain, where he went into exile in September 2024"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
+      "title": "Clock ticking, U.S. senators see path to deal to avoid government shutdown",
+      "link": "https://www.thehindu.com/news/international/clock-ticking-us-senators-see-path-to-deal-to-avoid-government-shutdown/article71775695.ece",
+      "pubDate": "Fri, 04 Dec 2026 08:06:02 +0530",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "keyPoints": "• federal agencies expires on December 11, including Federal Aviation Administration operations; Democrats seek vote to end offensive ​Iran operations"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
+      "title": "Strongest El Nino ever recorded set to peak December-January: UN",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
+      "pubDate": "Fri, 04 Dec 2026 07:48:06 +0530",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "keyPoints": "• The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
+      "title": "Attack on vessel near Hormuz Strait: Deceased sailor hailed from Gujarat, kin plan burial in Oman",
+      "link": "https://www.thehindu.com/news/international/attack-on-vessel-near-hormuz-strait-deceased-sailor-hailed-from-gujarat-kin-plan-burial-in-oman/article71665279.ece",
+      "pubDate": "Fri, 04 Dec 2026 07:05:22 +0530",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "keyPoints": "• Nahim Ajij Gandhar was among the 14 crew members on board the vessel, which was registered at Bedi port in Gujarat’s Jamnagar district"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
       "title": "Should lower interest rates: Trump after Fed Chair Warsh spoke to him about strong U.S. economy",
       "link": "https://www.thehindu.com/news/international/should-lower-interest-rates-trump-after-fed-chairwarsh-spoke-to-him-about-strong-us-economy/article71774801.ece",
       "pubDate": "Fri, 04 Dec 2026 04:42:19 +0530",
@@ -131,40 +167,13 @@
       "keyPoints": "• Dhaka had sent three letters seeking talks without receiving a reply, Bangladesh's Water Resources Minister recently said"
     },
     {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Supersized El Niño to persist into 2027, prolonging extreme weather risk: WMO",
-      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/supersized-el-nino-to-persist-into-2027-prolonging-extreme-weather-risk-wmo/article71774650.ece",
-      "pubDate": "Fri, 04 Dec 2026 03:02:42 +0530",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "keyPoints": "• The agency said early action would be critical, warning that El Niño could push an additional 49 million people ‌into acute food insecurity by the end of 2027"
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Trump signs energy and infrastructure permitting Bill into law",
-      "link": "https://www.thehindu.com/news/international/trump-signs-energy-and-infrastructure-permitting-bill-into-law/article71774640.ece",
-      "pubDate": "Fri, 04 Dec 2026 01:54:10 +0530",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "keyPoints": "• The legislation would ⁠overhaul federal permitting by setting a two-year target for major environmental reviews, requiring agencies to coordinate approvals and imposing new deadlines ‌on government decisions"
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Russia summons U.K., French Ambassadors over alleged Burnham-Macron call on Ukraine war",
-      "link": "https://www.thehindu.com/news/international/russia-summons-uk-french-ambassadors-over-allegedburnham-macron-call-on-ukraine-war/article71774600.ece",
-      "pubDate": "Fri, 04 Dec 2026 00:51:22 +0530",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "keyPoints": "• The Kremlin said the transcript ‌of the purported call was genuine ‌and ⁠showed that Paris and London ⁠wanted to keep Ukraine fighting for years and were planning for a nuclear clash with Russia"
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Jensen Huang concedes that Nvidia chips have been smuggled as part of complicated supply chain",
-      "link": "https://www.thehindu.com/news/international/jensen-huang-testifies-publicly-as-scrutiny-of-nvidia-deepens-on-capitol-hill/article71774379.ece",
-      "pubDate": "Thu, 03 Dec 2026 23:18:16 +0530",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "keyPoints": "• Senators of both parties forcefully pressed Jensen Huang on his close relationship with President Donald Trump and his acknowledged affair with Alice Huang"
+      "category": "scitech",
+      "categoryLabel": "🚀 Science, Tech & Environment",
+      "title": "Strongest El Nino ever recorded set to peak December-January: UN",
+      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/strongest-el-nino-ever-recorded-set-to-peak-december-january-un/article71772210.ece",
+      "pubDate": "Fri, 04 Dec 2026 07:48:06 +0530",
+      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
+      "keyPoints": "• The naturally-occurring weather phenomenon’s impact on temperatures, rainfall and marine ecosystems will be felt long afterwards, the UN’s World Meteorological Organization said, urging countries to get ready and protect citizens"
     },
     {
       "category": "scitech",
@@ -187,6 +196,15 @@
     {
       "category": "scitech",
       "categoryLabel": "🚀 Science, Tech & Environment",
+      "title": "Bastar rocks suggest earth’s earliest crust survived by melting anew",
+      "link": "https://www.thehindu.com/sci-tech/science/bastar-rocks-suggest-earth-earliest-crust-survived-melting-anew/article71772927.ece",
+      "pubDate": "Thu, 03 Dec 2026 17:28:09 +0530",
+      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
+      "keyPoints": "• Researchers studying rocks in Chhattisgarh found mineral grains about 3.86 billion years old alongside granite likely around 3.6 billion years old; their analyses support the view that early continental crust repeatedly melted and stabilised rather than being destroyed by new magma"
+    },
+    {
+      "category": "scitech",
+      "categoryLabel": "🚀 Science, Tech & Environment",
       "title": "Chip Age Review: The hidden cost of the chip that runs our world",
       "link": "https://www.thehindu.com/sci-tech/technology/chip-age-review-the-hidden-cost-of-the-chip-that-runs-our-world/article71771764.ece",
       "pubDate": "Thu, 03 Dec 2026 15:46:07 +0530",
@@ -201,24 +219,6 @@
       "pubDate": "Thu, 03 Dec 2026 15:45:44 +0530",
       "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
       "keyPoints": "• Private hospitals already deliver much of India’s inpatient and complex care, yet patients are least financially protected when they enter one.<br>• Experience abroad suggests that ownership need not determine access when financing is pooled and purchasing is strong"
-    },
-    {
-      "category": "scitech",
-      "categoryLabel": "🚀 Science, Tech & Environment",
-      "title": "U.S. tech giants release rare joint statement, support call for transition to higher digital security standards",
-      "link": "https://www.thehindu.com/sci-tech/technology/anthropic-others-support-us-post-quantum-encryption-guidance/article71771892.ece",
-      "pubDate": "Thu, 03 Dec 2026 14:58:57 +0530",
-      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
-      "keyPoints": "• NSA issued an advisory urging owners, operators and vendors of national security systems to immediately accelerate their transition to “quantum-resistant cryptography”"
-    },
-    {
-      "category": "scitech",
-      "categoryLabel": "🚀 Science, Tech & Environment",
-      "title": "The overstated buzz for Bandipur’s melanistic leopard cubs",
-      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/the-overstated-buzz-for-bandipurs-melanistic-leopard-cubs/article71771948.ece",
-      "pubDate": "Thu, 03 Dec 2026 14:04:10 +0530",
-      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
-      "keyPoints": "• Melanistic leopards, a.k.a.<br>• black panthers, make headlines whenever they are sighted in India, but they are less rare than believed"
     },
     {
       "category": "editorial",

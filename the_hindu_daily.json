@@ -1,9 +1,36 @@
 {
-  "updatedAt": "05 Dec 2026, 02:14 AM IST",
+  "updatedAt": "05 Dec 2026, 02:58 AM IST",
   "hookLine1": "Aaj ki Top 5 Khabrein jo aapke Exam ko Crack karengi - Sirf 3 minute mein!",
   "hookLine2": "Utho! Aaj ke is dynamic analysis mein RBI ka naya update aur Supreme Court ka landmark faisla shamil hai.",
   "totalArticles": 30,
   "articles": [
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Government ENT Hospital at Koti performs India’s first NEXA cochlear implant on two-year-old girl",
+      "link": "https://www.thehindu.com/news/cities/Hyderabad/government-ent-hospital-at-koti-performs-indias-first-nexa-cochlear-implant-on-two-year-old-girl/article71777263.ece",
+      "pubDate": "Sat, 05 Dec 2026 02:12:09 +0530",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "keyPoints": "• <strong>Key Update:</strong> Government ENT Hospital at Koti performs India’s first NEXA cochlear implant on two-year-old girl"
+    },
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "What changes does delimitation package propose? | Explained",
+      "link": "https://www.thehindu.com/news/national/what-changes-does-delimitation-package-propose-explained/article71778769.ece",
+      "pubDate": "Sat, 05 Dec 2026 01:51:01 +0530",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "keyPoints": "• The Bill allows the maximum permissible strength of the Lok Sabha to go up from 550 to 850; the figure for Legislative Assemblies is raised from 500 to 650"
+    },
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Train splits into two after coupling failure in U.P.'s Moradabad, passengers stranded for 90 minutes",
+      "link": "https://www.thehindu.com/news/national/uttar-pradesh/train-splits-into-two-after-coupling-failure-in-uttar-pradesh-moradabad/article71778796.ece",
+      "pubDate": "Sat, 05 Dec 2026 01:32:19 +0530",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "keyPoints": "• While the engine and the front portion of the train moved ahead, around 12 coaches got detached and remained behind; station superintendent said all passengers were safe and described the uncoupling of coaches as a normal occurrence"
+    },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
@@ -30,33 +57,6 @@
       "pubDate": "Sat, 05 Dec 2026 01:06:55 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
       "keyPoints": "• <strong>Key Update:</strong> 37 encroachments cleared from Anna Nagar Zone"
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "T.N. Ministerial team inspects rainfall-deficit areas in Villupuram",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-ministerial-team-inspects-rainfall-deficit-areas-in-villupuram/article71776239.ece",
-      "pubDate": "Sat, 05 Dec 2026 01:00:09 +0530",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• <strong>Key Update:</strong> T.N. Ministerial team inspects rainfall-deficit areas in Villupuram"
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "Parliament’s Winter Session likely to begin on Dec. 21",
-      "link": "https://www.thehindu.com/news/national/10-day-winter-session-of-parliament-to-begin-on-december-21/article71777752.ece",
-      "pubDate": "Sat, 05 Dec 2026 00:57:13 +0530",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• The Monsoon Session, which remained in suspended animation for over 100 days, was also prorogued by President Droupadi Murmu"
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "Raksha Expo to impact flight operations at Hyderabad airport between 3 p.m. and 4 p.m. from December 5 to 8",
-      "link": "https://www.thehindu.com/news/cities/Hyderabad/raksha-expo-to-impact-flight-operations-at-hyderabad-airport-between-3-pm-and-4-pm-from-december-5-to-7/article71777182.ece",
-      "pubDate": "Sat, 05 Dec 2026 00:53:25 +0530",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• <strong>Key Update:</strong> Raksha Expo to impact flight operations at Hyderabad airport between 3 p.m. and 4 p.m. from December 5 to 8"
     },
     {
       "category": "economy",
@@ -115,6 +115,15 @@
     {
       "category": "ir",
       "categoryLabel": "🌐 International Relations",
+      "title": "At least 23 African migrants die after boat sinks off Tunisia",
+      "link": "https://www.thehindu.com/news/international/several-african-migrants-die-after-boat-sinks-off-tunisia-updates/article71778822.ece",
+      "pubDate": "Sat, 05 Dec 2026 02:35:16 +0530",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "keyPoints": "• Fifteen others had been ‌rescued, ⁠while searches were underway ⁠for possible missing persons"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
       "title": "Trump doesn't expect Putin at Florida G20 Summit; Russia to send top official",
       "link": "https://www.thehindu.com/news/international/trump-doesnt-expect-putin-at-florida-g20-summit-russia-to-send-top-official/article71778694.ece",
       "pubDate": "Sat, 05 Dec 2026 01:48:41 +0530",
@@ -156,15 +165,6 @@
       "pubDate": "Fri, 04 Dec 2026 23:22:18 +0530",
       "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
       "keyPoints": "• Lebanon's cabinet referred the case, which involves a truck loaded with explosives belonging to Hezbollah that was seized in October while it was transporting them from eastern Lebanon towards Beirut"
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Bangladesh's NCP cautions government against 'embracing' Pakistan while opposing India",
-      "link": "https://www.thehindu.com/news/international/bangladeshs-ncp-cautions-government-against-embracing-pakistan-while-opposing-india/article71778483.ece",
-      "pubDate": "Fri, 04 Dec 2026 23:10:06 +0530",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "keyPoints": "• Referring to the 1971 Liberation War, NCP leader Nasiruddin Patwary said Bangladesh has not forgotten the humiliation and deprivation inflicted by Pakistan"
     },
     {
       "category": "scitech",

@@ -1,9 +1,27 @@
 {
-  "updatedAt": "05 Dec 2026, 02:58 AM IST",
+  "updatedAt": "05 Dec 2026, 04:12 AM IST",
   "hookLine1": "Aaj ki Top 5 Khabrein jo aapke Exam ko Crack karengi - Sirf 3 minute mein!",
   "hookLine2": "Utho! Aaj ke is dynamic analysis mein RBI ka naya update aur Supreme Court ka landmark faisla shamil hai.",
   "totalArticles": 30,
   "articles": [
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "UPPSC exam row: Aspirants hold candle march as postponement demand goes unheard",
+      "link": "https://www.thehindu.com/news/national/uttar-pradesh/uppsc-exam-row-aspirants-hold-candle-march-as-postponement-demand-goes-unheard/article71778303.ece",
+      "pubDate": "Sat, 05 Dec 2026 03:45:40 +0530",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "keyPoints": "• The Allahabad High Court on Friday (December 4, 2026) refused to stay or postpone the PCS premlims amid protests over the recruitment process"
+    },
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Kashmir Times’ YouTube, WhatsApp channels blocked in India, says editor",
+      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/kashmir-times-youtube-whatsapp-channels-blocked-in-india-says-editor/article71778428.ece",
+      "pubDate": "Sat, 05 Dec 2026 03:06:02 +0530",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "keyPoints": "• Editor Anuradha Bhasin alleged “a coordinated attempt to silence” the news portal"
+    },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
@@ -39,24 +57,6 @@
       "pubDate": "Sat, 05 Dec 2026 01:23:28 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
       "keyPoints": "• Prime Minister Narendra Modi will attend the conference, organised by the Intelligence Bureau (IB) on December 5 and 6 and participate in deliberations on key national security and policing issues"
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "Delimitation Bills unmasked the real face of Congress: PM Modi",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/womens-bill-unmasked-the-real-face-of-congress-says-pm-modi/article71777241.ece",
-      "pubDate": "Sat, 05 Dec 2026 01:15:29 +0530",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• Attributing the successful passing of the delimitation Bills to the blessings of Lord Venkateswara and Goddess Padmavati, PM Modi also thanked the MPs from Andhra Pradesh for extending overwhelming support to the Bills"
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "37 encroachments cleared from Anna Nagar Zone",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/37-encroachments-cleared-from-anna-nagar-zone/article71777492.ece",
-      "pubDate": "Sat, 05 Dec 2026 01:06:55 +0530",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• <strong>Key Update:</strong> 37 encroachments cleared from Anna Nagar Zone"
     },
     {
       "category": "economy",
@@ -115,6 +115,15 @@
     {
       "category": "ir",
       "categoryLabel": "🌐 International Relations",
+      "title": "Tanker explodes near Strait of Hormuz as U.S. strikes Iranian sea drone: IRGC",
+      "link": "https://www.thehindu.com/news/international/tanker-explodes-near-strait-of-hormuz-as-us-strikes-iranian-sea-drone-irgc/article71778821.ece",
+      "pubDate": "Sat, 05 Dec 2026 04:00:22 +0530",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "keyPoints": "• ​military ‌forces had struck an Iranian sea drone attempting ‌to lay ​mines in the Strait of ⁠Hormuz, the ⁠second such strike ‌in a week"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
       "title": "At least 23 African migrants die after boat sinks off Tunisia",
       "link": "https://www.thehindu.com/news/international/several-african-migrants-die-after-boat-sinks-off-tunisia-updates/article71778822.ece",
       "pubDate": "Sat, 05 Dec 2026 02:35:16 +0530",
@@ -156,15 +165,6 @@
       "pubDate": "Fri, 04 Dec 2026 23:26:54 +0530",
       "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
       "keyPoints": "• Two of the tankers were hit in waters north ​of Oman's ‌Khasab port and a third in waters off Musandam in the eastern part of the ‌strait, the Guards said"
-    },
-    {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Hezbollah will 'cut off' the hand of anyone who targets group: official",
-      "link": "https://www.thehindu.com/news/international/hezbollah-will-cut-off-the-hand-of-anyone-who-targets-group-official/article71778507.ece",
-      "pubDate": "Fri, 04 Dec 2026 23:22:18 +0530",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "keyPoints": "• Lebanon's cabinet referred the case, which involves a truck loaded with explosives belonging to Hezbollah that was seized in October while it was transporting them from eastern Lebanon towards Beirut"
     },
     {
       "category": "scitech",

@@ -1,9 +1,18 @@
 {
-  "updatedAt": "07 Dec 2026, 01:54 AM IST",
+  "updatedAt": "07 Dec 2026, 02:46 AM IST",
   "hookLine1": "Aaj ki Top 5 Khabrein jo aapke Exam ko Crack karengi - Sirf 3 minute mein!",
   "hookLine2": "Utho! Aaj ke is dynamic analysis mein RBI ka naya update aur Supreme Court ka landmark faisla shamil hai.",
   "totalArticles": 30,
   "articles": [
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Centre trying to ‘sensitise’ airlines on surging airfares: Civil Aviation Minister Naidu",
+      "link": "https://www.thehindu.com/news/national/centre-trying-to-sensitise-airlines-on-surging-airfares-civil-aviation-minister-naidu/article71783809.ece",
+      "pubDate": "Mon, 07 Dec 2026 01:56:22 +0530",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "keyPoints": "• Kinjarapu Rammohan Naidu says Hyderabad and Chennai will be the next hubs for international operations after Delhi and Mumbai"
+    },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
@@ -48,15 +57,6 @@
       "pubDate": "Mon, 07 Dec 2026 00:41:52 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
       "keyPoints": "• <strong>Key Update:</strong> Devotees injured in road accident in Vellore"
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "Crime Branch seeks detailed probe into alleged fraud over proposed Messi visit",
-      "link": "https://www.thehindu.com/news/national/kerala/crime-branch-seeks-detailed-probe-into-alleged-fraud-over-proposed-messi-visit/article71784141.ece",
-      "pubDate": "Mon, 07 Dec 2026 00:41:31 +0530",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• The Crime Branch alleged that Anto Augustine, with the intention of securing undue pecuniary advantage for himself and others, had entered into a criminal conspiracy with the then Sports Minister Abdurahiman and others by fabricating a claim that football icon Lionel Messi would visit Keralam"
     },
     {
       "category": "economy",
@@ -117,7 +117,7 @@
       "categoryLabel": "🌐 International Relations",
       "title": "Israel’s Eisenkot claims to form new government for parliament nod",
       "link": "https://www.thehindu.com/news/international/israel-new-government-announcement-eisenkot-netanyahu/article71784863.ece",
-      "pubDate": "Mon, 07 Dec 2026 01:47:45 +0530",
+      "pubDate": "Mon, 07 Dec 2026 01:53:04 +0530",
       "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
       "keyPoints": "• \"Mr President, I have the honour of informing you that I have decided to present the 38th government of the State of Israel to the Knesset for its approval,\" Mr.<br>• Eisenkot said in a statement hours before his official negotiating mandate was set to expire."
     },

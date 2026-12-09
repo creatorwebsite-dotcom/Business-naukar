@@ -1,9 +1,18 @@
 {
-  "updatedAt": "09 Dec 2026, 04:59 AM IST",
+  "updatedAt": "09 Dec 2026, 05:33 AM IST",
   "hookLine1": "Aaj ki Top 5 Khabrein jo aapke Exam ko Crack karengi - Sirf 3 minute mein!",
   "hookLine2": "Utho! Aaj ke is dynamic analysis mein RBI ka naya update aur Supreme Court ka landmark faisla shamil hai.",
   "totalArticles": 30,
   "articles": [
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Centre working to ensure mine operated entirely by women, says Union Minister Kishan Reddy",
+      "link": "https://www.thehindu.com/news/national/centre-working-to-ensure-mine-operated-entirely-by-women-says-union-minister-kishan-reddy/article71790691.ece",
+      "pubDate": "Wed, 09 Dec 2026 05:03:06 +0530",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "keyPoints": "• Reddy, said that India has four key strengths in the mining sector: its mineral wealth, a strong domestic market, a robust policy framework and world-class engineering talent"
+    },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
@@ -48,15 +57,6 @@
       "pubDate": "Wed, 09 Dec 2026 01:48:32 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
       "keyPoints": "• Backing the protestors, the Opposition leader is said to have made it clear that those who “switched” sides betrayed the cause of the Constitution"
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "Two CPOs suspended over bribery charges in Keralam’s Kochi",
-      "link": "https://www.thehindu.com/news/national/kerala/two-cpos-suspended-over-bribery-charges-in-keralams-kochi/article71790743.ece",
-      "pubDate": "Wed, 09 Dec 2026 01:44:07 +0530",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• <strong>Key Update:</strong> Two CPOs suspended over bribery charges in Keralam’s Kochi"
     },
     {
       "category": "economy",

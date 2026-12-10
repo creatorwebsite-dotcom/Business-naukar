@@ -1,9 +1,27 @@
 {
-  "updatedAt": "10 Dec 2026, 08:26 AM IST",
+  "updatedAt": "10 Dec 2026, 09:36 AM IST",
   "hookLine1": "Aaj ki Top 5 Khabrein jo aapke Exam ko Crack karengi - Sirf 3 minute mein!",
   "hookLine2": "Utho! Aaj ke is dynamic analysis mein RBI ka naya update aur Supreme Court ka landmark faisla shamil hai.",
   "totalArticles": 30,
   "articles": [
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Pavan Kapoor: Who is India’s next Foreign Secretary?",
+      "link": "https://www.thehindu.com/news/national/pavan-kapoor-vikram-misri-who-is-new-foreign-secretary-of-india/article71798181.ece",
+      "pubDate": "Thu, 10 Dec 2026 08:41:35 +0530",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "keyPoints": "• Pavan Kapoor, a career diplomat from the 1990 IFS batch, will accompany PM Modi on a four-nation tour beginning December 10"
+    },
+    {
+      "category": "national",
+      "categoryLabel": "🏛️ National & Polity",
+      "title": "Pavan Kapoor, Deputy NSA and former Ambassador to Russia, appointed Foreign Secretary",
+      "link": "https://www.thehindu.com/news/national/pavan-kapoor-succeeds-vikram-misri-as-next-foreign-secretary/article71796597.ece",
+      "pubDate": "Thu, 10 Dec 2026 08:26:49 +0530",
+      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
+      "keyPoints": "• Kapoor will replace Misri on December 30, will travel from Thursday with PM Modi on four-nation tour"
+    },
     {
       "category": "national",
       "categoryLabel": "🏛️ National & Polity",
@@ -39,24 +57,6 @@
       "pubDate": "Thu, 10 Dec 2026 07:42:26 +0530",
       "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
       "keyPoints": "• People should avoid close contact with infected individuals as the virus can spread through body fluids"
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "IRCTC allows passengers to opt out of meals on 39 Vande Bharat trains after criticism over compulsory charges",
-      "link": "https://www.thehindu.com/news/national/irctc-allows-passengers-to-opt-out-of-meals-on-39-vande-bharat-trains-rolls-back-compulsory-charges/article71798164.ece",
-      "pubDate": "Thu, 10 Dec 2026 07:20:24 +0530",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• On December 7, the IRCTC clarified that the compulsory meal-charge facility will be rolled out in a staggered manner, beginning with one or two trains by March 31, 2027"
-    },
-    {
-      "category": "national",
-      "categoryLabel": "🏛️ National & Polity",
-      "title": "How secure is the open-source code powering India’s digital systems? | Explained",
-      "link": "https://www.thehindu.com/news/national/how-secure-is-the-open-source-code-powering-indias-digital-systems-explained/article71796735.ece",
-      "pubDate": "Thu, 10 Dec 2026 07:19:48 +0530",
-      "examRelevance": "GS Paper-II: Polity, Governance, Supreme Court Judgements, Bills & Govt Schemes",
-      "keyPoints": "• CERT-In’s software inventory guidelines aim to improve visibility into software components, but experts say identifying vulnerabilities, securing applications and monitoring them throughout development remain major challenges"
     },
     {
       "category": "economy",
@@ -115,6 +115,15 @@
     {
       "category": "ir",
       "categoryLabel": "🌐 International Relations",
+      "title": "Pavan Kapoor: Who is India’s next Foreign Secretary?",
+      "link": "https://www.thehindu.com/news/national/pavan-kapoor-vikram-misri-who-is-new-foreign-secretary-of-india/article71798181.ece",
+      "pubDate": "Thu, 10 Dec 2026 08:41:35 +0530",
+      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
+      "keyPoints": "• Pavan Kapoor, a career diplomat from the 1990 IFS batch, will accompany PM Modi on a four-nation tour beginning December 10"
+    },
+    {
+      "category": "ir",
+      "categoryLabel": "🌐 International Relations",
       "title": "Canada’s Mark Carney to skip PM Modi's Toronto rally on December 11",
       "link": "https://www.thehindu.com/news/international/canadas-mark-carney-to-skip-pm-modis-toronto-rally-on-december-11/article71798177.ece",
       "pubDate": "Thu, 10 Dec 2026 07:54:45 +0530",
@@ -158,13 +167,31 @@
       "keyPoints": "• Warsh said that he did not see inflation in the United States worsening, despite data showing that prices have been rising."
     },
     {
-      "category": "ir",
-      "categoryLabel": "🌐 International Relations",
-      "title": "Israel’s Eisenkot names Liberman, centrist Lapid as Ministers",
-      "link": "https://www.thehindu.com/news/international/israels-eisenkot-names-liberman-centrist-lapid-as-ministers/article71797396.ece",
-      "pubDate": "Thu, 10 Dec 2026 04:50:20 +0530",
-      "examRelevance": "GS Paper-II & Current Affairs: Bilateral Agreements, Foreign Visits & UN/G20/BRICS",
-      "keyPoints": "• Eisenkot rejected accusations by Netanyahu that he was forming a government with Israel’s “enemies”."
+      "category": "scitech",
+      "categoryLabel": "🚀 Science, Tech & Environment",
+      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, poll finds",
+      "link": "https://www.thehindu.com/sci-tech/technology/americans-sour-on-nvidia-ceo-huang-skeptical-of-ai-reutersipsos-poll-finds/article71798200.ece",
+      "pubDate": "Thu, 10 Dec 2026 09:30:01 +0530",
+      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
+      "keyPoints": "• Some 58% of the country thinks AI probably played a role in recent tech outages that paralysed email and flights across the country"
+    },
+    {
+      "category": "scitech",
+      "categoryLabel": "🚀 Science, Tech & Environment",
+      "title": "Respiratory infections this winter: what to watch out for and how to stay protected",
+      "link": "https://www.thehindu.com/sci-tech/health/respiratory-infections-this-winter-what-to-watch-out-for-and-how-to-stay-protected/article71790766.ece",
+      "pubDate": "Thu, 10 Dec 2026 08:17:59 +0530",
+      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
+      "keyPoints": "• Experts explain common winter infections, symptoms to watch out for, who is at risk and how vaccination and precautions can help prevent complications"
+    },
+    {
+      "category": "scitech",
+      "categoryLabel": "🚀 Science, Tech & Environment",
+      "title": "Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock",
+      "link": "https://www.thehindu.com/news/international/nvidia-boss-jensen-huang-agrees-to-1-salary-forfeits-189-million-in-stock/article71798143.ece",
+      "pubDate": "Thu, 10 Dec 2026 06:31:19 +0530",
+      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
+      "keyPoints": "• <strong>Key Update:</strong> Nvidia boss Jensen Huang agrees to $1 salary, forfeits $189 million in stock"
     },
     {
       "category": "scitech",
@@ -192,33 +219,6 @@
       "pubDate": "Wed, 09 Dec 2026 22:54:03 +0530",
       "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
       "keyPoints": "• A bathtub metaphor proposed in 2001 by two MIT researchers is quite instructive to show why delayed action is as good as no action when it comes to climate change; unless the speed of inflow (emissions) is balanced to outflow (natural sinks), it will not be possible to stop the tub from overflowing"
-    },
-    {
-      "category": "scitech",
-      "categoryLabel": "🚀 Science, Tech & Environment",
-      "title": "Ground-level ozone pollution reaches toxic levels across India",
-      "link": "https://www.thehindu.com/data/ground-level-ozone-pollution-reaches-toxic-levels-across-india/article71796533.ece",
-      "pubDate": "Wed, 09 Dec 2026 22:22:10 +0530",
-      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
-      "keyPoints": "• Most of the country experienced ozone levels that have been categorised as poor, very poor and extremely poor"
-    },
-    {
-      "category": "scitech",
-      "categoryLabel": "🚀 Science, Tech & Environment",
-      "title": "A better blood test, but no real fall in anaemia",
-      "link": "https://www.thehindu.com/sci-tech/health/a-better-blood-test-but-no-real-fall-in-anaemia/article71754263.ece",
-      "pubDate": "Wed, 09 Dec 2026 20:31:49 +0530",
-      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
-      "keyPoints": "• ICMR’s SAMPADA survey estimates less anaemia than NFHS-5 did.<br>• Yet the only earlier national survey to test blood from a vein found almost the same share of young children anaemic in 2016-18.<br>• For many anaemic Indians, iron is not what is missing"
-    },
-    {
-      "category": "scitech",
-      "categoryLabel": "🚀 Science, Tech & Environment",
-      "title": "We want our parents in therapy. Do they want to participate?",
-      "link": "https://www.thehindu.com/sci-tech/health/we-want-our-parents-in-therapy-do-they-want-to-participate/article71760746.ece",
-      "pubDate": "Wed, 09 Dec 2026 20:29:13 +0530",
-      "examRelevance": "GS Paper-III & Prelims: ISRO/NASA Missions, Defense Updates, Tech & Climate Reports",
-      "keyPoints": "• Millennials have learned the language of therapy, and many now want it for their ageing parents.<br>• The parents, however, may not be willing or ready"
     },
     {
       "category": "editorial",
